@@ -31,7 +31,7 @@ The Lighthouse report screenshot is saved in `images/lighthouse-before.png`.
 
 The project has three measurable goals:
 
-1. Improve the user experience by making all website pages responsive on mobile, tablet, and desktop.
+1. Make all website pages responsive on mobile, tablet, and desktop, and achieve Lighthouse scores of at least 95 in Performance, 100 in Accessibility, 95 in Best Practices, and 95 in SEO.
 2. Allow customers to search the book catalogue and find books easily.
 3. Implement a Notify Me form that saves customer information and supports notifications when unavailable books become available.
 
